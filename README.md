@@ -42,7 +42,7 @@ python scripts/sample.py \
   --cfg-scale 7.5
 ```
 
-## Results (Simulated)
+## Results 
 
 | Metric | Value |
 |---|---|
