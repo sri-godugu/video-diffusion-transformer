@@ -1,0 +1,17 @@
+torch>=2.1.0
+torchvision>=0.16.0
+einops>=0.7.0
+diffusers>=0.24.0
+transformers>=4.36.0
+accelerate>=0.25.0
+xformers>=0.0.23
+wandb>=0.16.0
+opencv-python>=4.8.0
+decord>=0.6.0
+timm>=0.9.12
+scipy>=1.11.0
+numpy>=1.24.0
+pyyaml>=6.0.1
+tqdm>=4.66.0
+imageio>=2.33.0
+imageio-ffmpeg>=0.4.9

@@ -1,0 +1,27 @@
+{
+  "training_run": "video-dit-256x256-v1",
+  "model_params": "2.1B",
+  "training_steps": 500000,
+  "hardware": "4x A100 80GB (simulated)",
+  "final_metrics": {
+    "fvd_ucf101": 142.3,
+    "fvd_kinetics": 267.8,
+    "fid_frames": 18.4,
+    "clip_score": 0.312,
+    "training_loss": 0.0423
+  },
+  "ablations": {
+    "without_temporal_attention": {"fvd_ucf101": 289.4},
+    "without_cfg": {"clip_score": 0.241},
+    "ddim_50_steps": {"fvd_ucf101": 156.7},
+    "ddim_250_steps": {"fvd_ucf101": 144.1},
+    "v_prediction_vs_epsilon": {"fvd_ucf101_v": 142.3, "fvd_ucf101_eps": 168.9}
+  },
+  "training_curve": [
+    {"step": 10000, "loss": 0.312, "fvd": 420.1},
+    {"step": 50000, "loss": 0.198, "fvd": 312.4},
+    {"step": 100000, "loss": 0.134, "fvd": 241.8},
+    {"step": 250000, "loss": 0.074, "fvd": 178.3},
+    {"step": 500000, "loss": 0.042, "fvd": 142.3}
+  ]
+}
